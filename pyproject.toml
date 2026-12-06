@@ -3,9 +3,9 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "cellsu888"
+name = "cell_su7_for_free"
 version = "4.2.1"
-description = "Local-first editable scientific figure reconstruction with optional AI providers"
+description = "本地优先的可编辑科学图示重建工具，支持可选 AI 服务商"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 readme = "README.md"
@@ -22,7 +22,7 @@ ai = ["requests>=2.31,<3", "keyring>=25,<27"]
 test = ["pytest>=8,<10", "CairoSVG>=2.7,<3", "pytesseract>=0.3.10,<1", "requests>=2.31,<3"]
 
 [project.scripts]
-cellsu888 = "app:cli"
+cell_su7_for_free = "app:cli"
 
 [tool.setuptools]
 py-modules = ["app", "engine", "precision_trace", "geometry", "clipping", "quality_report", "fontmetrics", "ai_bridge", "deepseek_workflow", "server", "doctor", "studio_ui", "ui_flow", "visual_editor", "perceptual_color", "structure_aware"]
